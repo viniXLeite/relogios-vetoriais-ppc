@@ -1,9 +1,5 @@
 # **Relógios Vetoriais**
 
-## Integrantes:
-### - Antonio Francisco dos Santos Reis
-### - Vinicius Leite Xavier
-
 # Manual de execução do código
 
 ### 1. Compile e execute o código
@@ -11,3 +7,7 @@
 
 
 ```./pc 1```
+
+## Integrantes:
+### - Antonio Francisco dos Santos Reis
+### - Vinicius Leite Xavier
