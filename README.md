@@ -6,18 +6,8 @@
 
 # Manual de execução do código
 
-### 1. Atualize as dependências
-```sudo apt update```
+### 1. Compile e execute o código
+```gcc -pthread -o pc prod-cons.c```
 
 
-
-```sudo apt upgrade```
-
-### 2. Instale a lib MPI no linux
-```sudo apt install libopenmpi-dev openmpi-bin```
-
-### 3. Compile e execute o código
-```mpicc -o rv rv.c```
-
-
-```mpirun -np 3 ./rv```
+```./pc 1```
