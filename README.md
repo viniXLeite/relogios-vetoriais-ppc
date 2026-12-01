@@ -3,10 +3,10 @@
 # Manual de execução do código
 
 ### 1. Compile e execute o código
-```gcc -pthread -o pc prod-cons.c```
+```mpicc -Wall -Wextra -pthread -o etp3 rv-threads.c```
 
 
-```./pc 1```
+```mpirun -np 3 ./etapa3```
 
 ## Integrantes:
 ### - Antonio Francisco dos Santos Reis
