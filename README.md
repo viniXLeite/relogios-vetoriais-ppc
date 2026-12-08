@@ -1,12 +1,13 @@
 # **Relógios Vetoriais**
 
-# Manual de execução do código
+## Executar a etapa 4
 
-### 1. Compile e execute o código
-```mpicc -Wall -Wextra -pthread -o etp3 rv-threads.c```
+Com MPI (`MPI_THREAD_MULTIPLE`) e POSIX Threads instalados, compile e execute com três processos.
 
-
-```mpirun -np 3 ./etapa3```
+```sh
+mpicc -Wall -Wextra -pthread -o etapa4 rv-threads.c
+mpirun -np 3 ./etapa4
+```
 
 ## Integrantes:
 ### - Antonio Francisco dos Santos Reis
